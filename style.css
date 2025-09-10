@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+}
+
+#movie-list {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    width: 300px;
+}
+
+#movie-list li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+}
+
+#movie-list li:hover {
+    background-color: #e0e0e0;
+}
+
+#add-movie-btn {
+    margin-top: 15px;
+    padding: 8px 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
